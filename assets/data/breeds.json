@@ -1,0 +1,88 @@
+{
+  "cavoodle": {
+    "name": "Cavoodle",
+    "species": "dog",
+    "tagline": "Your clever Cavoodle thrives on routine",
+    "watchpoints": ["Ear infections", "Dental issues", "Mitral valve disease"],
+    "defaultRoutine": [
+      { "id": "morning_walk", "title": "Morning walk", "icon": "walk", "category": "walk", "timeBlock": "morning", "suggestedTime": "07:30", "durationMinutes": 30, "note": "Cavoodles thrive on 30-45 min daily activity. Keep mornings cooler in summer." },
+      { "id": "breakfast", "title": "Breakfast", "icon": "bowl", "category": "feed", "timeBlock": "morning", "suggestedTime": "08:00", "durationMinutes": 10, "note": "Measured portion — Cavoodles can put on weight quickly." },
+      { "id": "ear_check", "title": "Ear check", "icon": "ear", "category": "grooming", "timeBlock": "morning", "suggestedTime": "08:15", "durationMinutes": 2, "note": "Floppy ears trap moisture. A 30-second daily check prevents infections." },
+      { "id": "play", "title": "Play session", "icon": "ball", "category": "play", "timeBlock": "afternoon", "suggestedTime": "14:00", "durationMinutes": 15, "note": "Cavoodles are clever — try a puzzle toy or new trick." },
+      { "id": "evening_walk", "title": "Evening walk", "icon": "walk", "category": "walk", "timeBlock": "evening", "suggestedTime": "18:00", "durationMinutes": 25, "note": "Second walk helps them settle for the night." },
+      { "id": "dinner", "title": "Dinner", "icon": "bowl", "category": "feed", "timeBlock": "evening", "suggestedTime": "18:30", "durationMinutes": 10, "note": null },
+      { "id": "brush_teeth", "title": "Brush teeth", "icon": "tooth", "category": "grooming", "timeBlock": "evening", "suggestedTime": "20:00", "durationMinutes": 3, "note": "Small breeds are prone to dental disease. Daily brushing is the single biggest preventer." }
+    ]
+  },
+  "labrador": {
+    "name": "Labrador",
+    "species": "dog",
+    "tagline": "Your hungry Lab needs measured fuel",
+    "watchpoints": ["Hip dysplasia", "Weight gain", "Elbow dysplasia"],
+    "defaultRoutine": [
+      { "id": "morning_walk", "title": "Long morning walk", "icon": "walk", "category": "walk", "timeBlock": "morning", "suggestedTime": "07:00", "durationMinutes": 45, "note": "Labs need 60+ min of exercise daily. A longer morning walk sets the tone." },
+      { "id": "breakfast", "title": "Breakfast (measured)", "icon": "bowl", "category": "feed", "timeBlock": "morning", "suggestedTime": "08:00", "durationMinutes": 10, "note": "Labs are food-driven and will eat anything. Measure to the gram." },
+      { "id": "training", "title": "Training session", "icon": "ball", "category": "play", "timeBlock": "afternoon", "suggestedTime": "13:00", "durationMinutes": 15, "note": "5-15 mins of training burns more energy than a walk." },
+      { "id": "swim_or_run", "title": "Swim or run", "icon": "wave", "category": "play", "timeBlock": "afternoon", "suggestedTime": "16:00", "durationMinutes": 30, "note": "Low-impact exercise is gentler on hips and elbows long-term." },
+      { "id": "dinner", "title": "Dinner", "icon": "bowl", "category": "feed", "timeBlock": "evening", "suggestedTime": "18:30", "durationMinutes": 10, "note": null },
+      { "id": "evening_walk", "title": "Sniff walk", "icon": "walk", "category": "walk", "timeBlock": "evening", "suggestedTime": "19:30", "durationMinutes": 20, "note": "Slower, sniff-led walk. Mental stimulation > pace." }
+    ]
+  },
+  "dachshund": {
+    "name": "Dachshund",
+    "species": "dog",
+    "tagline": "Your long-bodied buddy needs careful moves",
+    "watchpoints": ["IVDD (spinal disease)", "Obesity", "Dental issues"],
+    "defaultRoutine": [
+      { "id": "gentle_walk", "title": "Gentle morning walk", "icon": "walk", "category": "walk", "timeBlock": "morning", "suggestedTime": "08:00", "durationMinutes": 20, "note": "Flat ground only. Avoid stairs and jumping — IVDD is the biggest risk for Dachshunds." },
+      { "id": "breakfast", "title": "Breakfast", "icon": "bowl", "category": "feed", "timeBlock": "morning", "suggestedTime": "08:30", "durationMinutes": 10, "note": "Extra weight directly increases IVDD risk. Strict portion control." },
+      { "id": "lift_check", "title": "Spine-friendly check", "icon": "heart", "category": "rest", "timeBlock": "afternoon", "suggestedTime": "13:00", "durationMinutes": 1, "note": "Lift them onto sofas. Use ramps for stairs and cars." },
+      { "id": "play", "title": "Floor-level play", "icon": "ball", "category": "play", "timeBlock": "afternoon", "suggestedTime": "15:00", "durationMinutes": 15, "note": "Tug or sniff games. Skip fetch with high jumps." },
+      { "id": "dinner", "title": "Dinner", "icon": "bowl", "category": "feed", "timeBlock": "evening", "suggestedTime": "18:30", "durationMinutes": 10, "note": null },
+      { "id": "evening_walk", "title": "Evening stroll", "icon": "walk", "category": "walk", "timeBlock": "evening", "suggestedTime": "19:00", "durationMinutes": 15, "note": "Short and flat." },
+      { "id": "brush_teeth", "title": "Brush teeth", "icon": "tooth", "category": "grooming", "timeBlock": "evening", "suggestedTime": "20:00", "durationMinutes": 3, "note": null }
+    ]
+  },
+  "french_bulldog": {
+    "name": "French Bulldog",
+    "species": "dog",
+    "tagline": "Your stylish Frenchie keeps it cool",
+    "watchpoints": ["BOAS (breathing)", "Heat stress", "Skin fold dermatitis"],
+    "defaultRoutine": [
+      { "id": "cool_walk", "title": "Cool morning walk", "icon": "walk", "category": "walk", "timeBlock": "morning", "suggestedTime": "07:00", "durationMinutes": 15, "note": "Frenchies overheat fast. Walk before 8am in summer, never midday." },
+      { "id": "breakfast", "title": "Breakfast", "icon": "bowl", "category": "feed", "timeBlock": "morning", "suggestedTime": "08:00", "durationMinutes": 10, "note": null },
+      { "id": "fold_clean", "title": "Clean face folds", "icon": "spray", "category": "grooming", "timeBlock": "morning", "suggestedTime": "08:15", "durationMinutes": 2, "note": "Damp wipe between folds prevents skin infections." },
+      { "id": "indoor_play", "title": "Indoor play", "icon": "ball", "category": "play", "timeBlock": "afternoon", "suggestedTime": "14:00", "durationMinutes": 10, "note": "Short bursts. Watch breathing — pause if they're panting hard." },
+      { "id": "dinner", "title": "Dinner", "icon": "bowl", "category": "feed", "timeBlock": "evening", "suggestedTime": "18:30", "durationMinutes": 10, "note": null },
+      { "id": "evening_walk", "title": "Cool evening walk", "icon": "walk", "category": "walk", "timeBlock": "evening", "suggestedTime": "19:30", "durationMinutes": 15, "note": "After sunset in warm months." }
+    ]
+  },
+  "domestic_shorthair": {
+    "name": "Domestic Shorthair",
+    "species": "cat",
+    "tagline": "Your indoor hunter still needs the hunt",
+    "watchpoints": ["Dental disease", "Weight", "Urinary issues"],
+    "defaultRoutine": [
+      { "id": "breakfast", "title": "Breakfast", "icon": "bowl", "category": "feed", "timeBlock": "morning", "suggestedTime": "07:00", "durationMinutes": 5, "note": "Measured portion. Indoor cats gain weight easily." },
+      { "id": "litter_morning", "title": "Litter check", "icon": "sparkle", "category": "grooming", "timeBlock": "morning", "suggestedTime": "07:30", "durationMinutes": 2, "note": "Twice-daily scoop. Litter habits are an early warning for urinary issues." },
+      { "id": "water_refresh", "title": "Fresh water", "icon": "wave", "category": "feed", "timeBlock": "morning", "suggestedTime": "07:35", "durationMinutes": 1, "note": "Cats drink more from fresh, moving water — prevents urinary issues." },
+      { "id": "play_hunt", "title": "Hunt play", "icon": "ball", "category": "play", "timeBlock": "afternoon", "suggestedTime": "16:00", "durationMinutes": 10, "note": "Wand toy or laser. Mimics hunting and burns calories indoor cats don't." },
+      { "id": "dinner", "title": "Dinner", "icon": "bowl", "category": "feed", "timeBlock": "evening", "suggestedTime": "18:00", "durationMinutes": 5, "note": null },
+      { "id": "litter_evening", "title": "Litter check", "icon": "sparkle", "category": "grooming", "timeBlock": "evening", "suggestedTime": "20:00", "durationMinutes": 2, "note": null }
+    ]
+  },
+  "ragdoll": {
+    "name": "Ragdoll",
+    "species": "cat",
+    "tagline": "Your floppy Ragdoll loves the brush",
+    "watchpoints": ["HCM (heart disease)", "Matted fur", "Dental disease"],
+    "defaultRoutine": [
+      { "id": "breakfast", "title": "Breakfast", "icon": "bowl", "category": "feed", "timeBlock": "morning", "suggestedTime": "07:00", "durationMinutes": 5, "note": null },
+      { "id": "brush_coat", "title": "Brush coat", "icon": "brush", "category": "grooming", "timeBlock": "morning", "suggestedTime": "07:30", "durationMinutes": 5, "note": "Daily brushing prevents painful mats and hairballs. Ragdolls love it." },
+      { "id": "litter_morning", "title": "Litter check", "icon": "sparkle", "category": "grooming", "timeBlock": "morning", "suggestedTime": "07:45", "durationMinutes": 2, "note": null },
+      { "id": "play_gentle", "title": "Gentle play", "icon": "ball", "category": "play", "timeBlock": "afternoon", "suggestedTime": "15:00", "durationMinutes": 10, "note": "Ragdolls are mellow but still need movement to manage weight." },
+      { "id": "dinner", "title": "Dinner", "icon": "bowl", "category": "feed", "timeBlock": "evening", "suggestedTime": "18:00", "durationMinutes": 5, "note": null },
+      { "id": "evening_brush", "title": "Quick brush", "icon": "brush", "category": "grooming", "timeBlock": "evening", "suggestedTime": "20:30", "durationMinutes": 3, "note": "Twice daily during shedding season." }
+    ]
+  }
+}
