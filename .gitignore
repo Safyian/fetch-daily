@@ -58,4 +58,4 @@ ios/Flutter/flutter_export_environment.sh
 *.env
 
 # macOS
-.DS_Store
+.DS_Store.claude/
